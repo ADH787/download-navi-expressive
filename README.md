@@ -38,8 +38,8 @@ engine, service, database and repositories are retained.
 
 - [REDESIGN.md](REDESIGN.md) — what changed and the settings-parity checklist
 - [AI_DISCLOSURE.md](AI_DISCLOSURE.md) — scope of AI assistance and licensing notes
-- APK: `app/build/outputs/apk/debug/app-debug.apk` after building, or the debug APK
-  in the maintainer's local download folder
+- Build with `JAVA_HOME=/path/to/jdk-21 ./gradlew :app:assembleDebug`; the APK is at
+  `app/build/outputs/apk/debug/app-debug.apk`
 
 ## 📋 Features
 
