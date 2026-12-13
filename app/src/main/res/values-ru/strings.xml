@@ -316,10 +316,10 @@
     <string name="pref_browser_hide_menu_icon_summary">Скрыть иконку браузера из меню главного экрана</string>
     <!-- About dialog -->
     <string name="about_title">О Download Navi</string>
-    <string name="about_description"><![CDATA[    Больше информации, а также помочь проекту: <a href="https://github.com/ADH787/download-navi">https://github.com/ADH787/download-navi</a><br><br>
+    <string name="about_description"><![CDATA[    Больше информации, а также помочь проекту: <a href="https://github.com/ADH787/download-navi-expressive">https://github.com/ADH787/download-navi-expressive</a><br><br>
     Download Navi - свободный и Open Source менеджер загрузок для Android 4.4+<br><br>
     Download Navi является свободным программным обеспечением, выпущенным в соответствии с условиями лицензииe <a href="http://www.gnu.org/copyleft/gpl.html">GNU General Public License v3 (GPLv3)</a><br><br>
-    <a href="https://github.com/ADH787/download-navi/blob/HEAD/PRIVACY.md">Политика конфидециальности</a>]]></string>
+    <a href="https://github.com/ADH787/download-navi-expressive/blob/HEAD/PRIVACY.md">Политика конфидециальности</a>]]></string>
     <string name="about_changelog">Изменения</string>
     <string name="move_file_error">Не удалось перместить файл</string>
     <string name="uncompress_archive_error">Не удалось распаковать архив</string>

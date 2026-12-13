@@ -20,9 +20,9 @@ The original download engine, service, Room database and repositories are retain
 
 ## Download
 
-[![Latest release](https://img.shields.io/github/v/release/ADH787/download-navi?include_prereleases&label=release)](https://github.com/ADH787/download-navi/releases)
+[![Latest release](https://img.shields.io/github/v/release/ADH787/download-navi-expressive?include_prereleases&label=release)](https://github.com/ADH787/download-navi-expressive/releases)
 
-- **Debug APK:** [DownloadNavi-expressive-debug.apk](https://github.com/ADH787/download-navi/releases/download/v1.6.7-expressive/DownloadNavi-expressive-debug.apk)
+- **Debug APK:** [DownloadNavi-expressive-debug.apk](https://github.com/ADH787/download-navi-expressive/releases/download/v1.6.7-expressive/DownloadNavi-expressive-debug.apk)
 - **Source code:** this repository; every GitHub release also includes automatic
   source archives plus an explicit source ZIP asset.
 
