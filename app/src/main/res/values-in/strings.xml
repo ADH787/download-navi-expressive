@@ -305,10 +305,10 @@
     <string name="pref_browser_hide_menu_icon_summary">Sembunyikan ikon peramban dari menu layar utama</string>
     <!-- About dialog -->
     <string name="about_title">Tentang Download Navi</string>
-    <string name="about_description"><![CDATA[    Informasi dan ikut dukung proyek ini: <a href="https://github.com/TachibanaGeneralLaboratories/download-navi">https://github.com/TachibanaGeneralLaboratories/download-navi</a><br><br>
+    <string name="about_description"><![CDATA[    Informasi dan ikut dukung proyek ini: <a href="https://github.com/ADH787/download-navi-expressive">https://github.com/ADH787/download-navi-expressive</a><br><br>
     Download Navi adalah pengelola unduhan gratis dan bersumber tebuka untuk Android 4.4+<br><br>
     Download Navi adalah perangkat lunak bebas, dirilis dibawah perlindungan <a href="http://www.gnu.org/copyleft/gpl.html">Lisensi Publik Umum GNU v3 (GPLv3)</a><br><br>
-    <a href="https://github.com/TachibanaGeneralLaboratories/download-navi/blob/HEAD/PRIVACY.md">Kebijakan Privasi</a>]]></string>
+    <a href="https://github.com/ADH787/download-navi-expressive/blob/HEAD/PRIVACY.md">Kebijakan Privasi</a>]]></string>
     <string name="about_changelog">Catatan perubahan</string>
     <string name="checksum">Checksums</string>
     <string name="folder">Folders</string>

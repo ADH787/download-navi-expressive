@@ -1,21 +1,27 @@
-# Features
+Unofficial, AI-assisted fork of Download Navi with a Material You / Material 3 Expressive interface.
 
-* Free and Open Source software (FOSS)
-* Material Design
-* Multiple themes (Light, Dark, Black)
-* Android TV support
-* Chrome OS support
+The foreground UI is rebuilt in Kotlin and Jetpack Compose. The original download engine, background service, Room database and repositories are retained.
+
+AI disclosure
+This fork's redesign and related changes were produced with AI assistance (OpenCode coding agent, DeepSeek V4.1 Flash) under the maintainer's direction. It is not affiliated with or endorsed by the upstream project. See the repository's AI_DISCLOSURE.md for details.
+
+What is different
+* Material You dynamic colour on Android 12+
+* System, Light, Dark and optional AMOLED themes
+* Redesigned downloads screen with live speed, progress, search, filters, sorting and details
+* Compose add-download sheet
+* Full-width expressive settings rows covering all original preferences
+* New adaptive launcher icon, dark splash and legacy icons
+
+Core download features
+* Free and Open Source software (GPL-3.0)
 * Pause and resume downloads
-* Browsers support
-* Built-in browser
-* Simultaneous downloads (default 3)
-* Multi part downloading (max 16)
-* Download files in background
-* Unmetered connections only support (ex. Wi-Fi)
-* Roaming controls
-* User agent controls
-* Calculate hash value (MD5 & SHA-256)
-* Power Management and battery control
-* Various automatic actions after finishing download
-* Speed limit
-* [Android 8.0+] Auto-uncompress archive. Archiver formats: zip, tar, 7z, ar, cpio, dump. Compressor formats: gzip, bzip2, xz, lzma, Pack200, DEFLATE, DEFLATE64, Z
+* Simultaneous downloads (default 3) and multi-part downloading (up to 16)
+* Background downloading
+* Unmetered connections only and roaming controls
+* User-agent controls
+* MD5 and SHA-256 checksums
+* Power management and battery control
+* Speed limit and retry controls
+* Automatic archive decompression on supported Android versions
+* Configurable storage and move-after-download folders

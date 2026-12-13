@@ -14,7 +14,7 @@ android {
         /* Kept at 33 on purpose: the download service relies on the pre-34
          * foreground-service rules. compileSdk is modern for Compose. */
         targetSdkVersion 33
-        versionCode 20
+        versionCode 21
         /*
          * Convection:
          *  major.minor.[revision][-some_info]

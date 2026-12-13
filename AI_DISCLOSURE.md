@@ -1,8 +1,7 @@
 # AI Assistance & Standalone Repository Disclosure
 
-This repository is an **unofficial standalone build** based on
-[Download Navi](https://github.com/TachibanaGeneralLaboratories/download-navi),
-originally by Tachibana General Laboratories, LLC and Yaroslav Pronin.
+This repository is an **unofficial standalone build** based on **Download Navi**, originally by
+Tachibana General Laboratories, LLC and Yaroslav Pronin.
 This repository is **not affiliated with, sponsored by, or endorsed by** the upstream
 project or its authors. It is an independent standalone repository, not a GitHub fork.
 
