@@ -1,14 +1,19 @@
 > [!IMPORTANT]
-> **This is an unofficial, AI-assisted fork of Download Navi.**
+> **This is an unofficial, AI-assisted standalone build of Download Navi.**
 > It is not affiliated with or endorsed by Tachibana General Laboratories or the
-> original author. The Material You / Material 3 Expressive redesign, Compose UI,
+> original author. This is an independent standalone repository, not a GitHub fork;
+> it is based on the upstream source. The Material You / Material 3 Expressive redesign, Compose UI,
 > settings screens, icon/splash integration and related build changes were produced
 > with AI assistance (**OpenCode coding agent, DeepSeek V4.1 Flash**) under the
-> direction of the fork maintainer, [@ADH787](https://github.com/ADH787).
+> direction of the repository maintainer, [@ADH787](https://github.com/ADH787).
 > The original download engine and GPL-3.0 code remain under their original
 > copyright. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md), [REDESIGN.md](REDESIGN.md)
 > and [LICENSE.md](LICENSE.md). The F-Droid/GitHub/direct-download links below point
-> to the **upstream** project, not this fork.
+> to the **upstream** project, not this build.
+
+## Download
+
+Debug APK builds are published on the [Releases page](https://github.com/ADH787/download-navi-expressive/releases). The current APK is an AI-assisted, debug-signed build (Android 7.0+).
 
 [![Releases](https://img.shields.io/github/downloads/TachibanaGeneralLaboratories/download-navi/total.svg)](https://github.com/TachibanaGeneralLaboratories/download-navi/releases)
 [![Crowdin](https://d322cqt584bo4o.cloudfront.net/download-navi/localized.svg)](https://crowdin.com/project/download-navi)
@@ -28,9 +33,9 @@ Download Navi
 
 Download Navi is a free and Open Source download manager for Android 4.4+.
 
-## Fork changes (AI-assisted)
+## Changes in this build (AI-assisted)
 
-This fork replaces the foreground Android UI with a Kotlin + Jetpack Compose
+This repository replaces the foreground Android UI with a Kotlin + Jetpack Compose
 Material 3 Expressive interface, including Material You dynamic colour,
 System/Light/Dark/AMOLED themes, a redesigned settings hub with full-width rows,
 a Compose add-download sheet, and new adaptive/splash icons. The original download
