@@ -41,6 +41,7 @@ import android.content.IntentFilter;
 import android.content.SharedPreferences;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
+import android.content.res.Configuration;
 import android.content.res.Resources;
 import android.net.NetworkCapabilities;
 import android.net.NetworkInfo;
@@ -123,6 +124,11 @@ public class Utils {
         return RepositoryHelper.getSettingsRepository(appContext).theme();
     }
 
+    private static boolean isSystemDark(@NonNull Context context) {
+        return (context.getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+                == Configuration.UI_MODE_NIGHT_YES;
+    }
+
     public static int getAppTheme(@NonNull Context appContext) {
         int theme = getThemePreference(appContext);
 
@@ -132,6 +138,8 @@ public class Utils {
             return R.style.AppTheme_Dark;
         else if (theme == Integer.parseInt(appContext.getString(R.string.pref_theme_black_value)))
             return R.style.AppTheme_Black;
+        else if (theme == Integer.parseInt(appContext.getString(R.string.pref_theme_system_value)))
+            return isSystemDark(appContext) ? R.style.AppTheme_Dark : R.style.AppTheme;
 
         return R.style.AppTheme;
     }
@@ -145,6 +153,8 @@ public class Utils {
             return R.style.AppTheme_Translucent_Dark;
         else if (theme == Integer.parseInt(appContext.getString(R.string.pref_theme_black_value)))
             return R.style.AppTheme_Translucent_Black;
+        else if (theme == Integer.parseInt(appContext.getString(R.string.pref_theme_system_value)))
+            return isSystemDark(appContext) ? R.style.AppTheme_Translucent_Dark : R.style.AppTheme_Translucent;
 
         return R.style.AppTheme_Translucent;
     }
@@ -158,6 +168,8 @@ public class Utils {
             return R.style.AppTheme_Settings_Dark;
         else if (theme == Integer.parseInt(appContext.getString(R.string.pref_theme_black_value)))
             return R.style.AppTheme_Settings_Black;
+        else if (theme == Integer.parseInt(appContext.getString(R.string.pref_theme_system_value)))
+            return isSystemDark(appContext) ? R.style.AppTheme_Settings_Dark : R.style.AppTheme_Settings;
 
         return R.style.AppTheme_Settings;
     }

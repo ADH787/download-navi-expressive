@@ -258,8 +258,10 @@
 
     <style name="BaseTheme.Launcher" parent="BaseTheme">
         <item name="android:windowBackground">@drawable/splash_screen</item>
-
-        <item name="statusBarColor">@color/primary_dark</item>
+        <item name="statusBarColor">@color/splash_background</item>
+        <item name="android:statusBarColor">@color/splash_background</item>
+        <item name="android:navigationBarColor">@color/splash_background</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
     <style name="BrowserContextMenuItem" parent="@style/TextAppearance.MaterialComponents.Body1">

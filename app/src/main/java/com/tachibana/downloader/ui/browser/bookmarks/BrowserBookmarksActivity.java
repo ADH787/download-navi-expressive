@@ -222,16 +222,12 @@ public class BrowserBookmarksActivity extends AppCompatActivity
     @Override
     public void onItemMenuClicked(int menuId, @NonNull BrowserBookmarkItem item)
     {
-        switch (menuId) {
-            case R.id.edit_bookmark_menu:
-                showEditDialog(item);
-                break;
-            case R.id.delete_bookmark_menu:
-                delete(Collections.singletonList(item));
-                break;
-            case R.id.share_bookmark_menu:
-                shareBookmark(item);
-                break;
+        if (menuId == R.id.edit_bookmark_menu) {
+            showEditDialog(item);
+        } else if (menuId == R.id.delete_bookmark_menu) {
+            delete(Collections.singletonList(item));
+        } else if (menuId == R.id.share_bookmark_menu) {
+            shareBookmark(item);
         }
     }
 
@@ -263,22 +259,18 @@ public class BrowserBookmarksActivity extends AppCompatActivity
         @Override
         public boolean onActionItemClicked(ActionMode mode, MenuItem item)
         {
-            switch (item.getItemId()) {
-                case R.id.edit_bookmark_menu:
-                    editSelectedBookmark();
-                    mode.finish();
-                    break;
-                case R.id.delete_bookmark_menu:
-                    deleteSelectedBookmarks();
-                    mode.finish();
-                    break;
-                case R.id.share_bookmark_menu:
-                    shareSelectedBookmarks();
-                    mode.finish();
-                    break;
-                case R.id.select_all_menu:
-                    selectAllBookmarks();
-                    break;
+            int itemId = item.getItemId();
+            if (itemId == R.id.edit_bookmark_menu) {
+                editSelectedBookmark();
+                mode.finish();
+            } else if (itemId == R.id.delete_bookmark_menu) {
+                deleteSelectedBookmarks();
+                mode.finish();
+            } else if (itemId == R.id.share_bookmark_menu) {
+                shareSelectedBookmarks();
+                mode.finish();
+            } else if (itemId == R.id.select_all_menu) {
+                selectAllBookmarks();
             }
 
             return true;

@@ -45,7 +45,7 @@ import com.jaredrummler.android.colorpicker.ColorPreferenceCompat;
 import com.tachibana.downloader.R;
 import com.tachibana.downloader.core.RepositoryHelper;
 import com.tachibana.downloader.core.settings.SettingsRepository;
-import com.tachibana.downloader.ui.main.MainActivity;
+import com.tachibana.downloader.ui.compose.ComposeMainActivity;
 
 public class AppearanceSettingsFragment extends PreferenceFragmentCompat
         implements Preference.OnPreferenceChangeListener
@@ -254,7 +254,7 @@ public class AppearanceSettingsFragment extends PreferenceFragmentCompat
 
     private void restartMainActivity()
     {
-        Intent intent = new Intent(getActivity().getApplicationContext(), MainActivity.class);
+        Intent intent = new Intent(getActivity().getApplicationContext(), ComposeMainActivity.class);
         intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK);
         startActivity(intent);
     }

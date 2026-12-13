@@ -344,21 +344,17 @@ public abstract class DownloadsFragment extends Fragment
         @Override
         public boolean onActionItemClicked(ActionMode mode, MenuItem item)
         {
-            switch (item.getItemId()) {
-                case R.id.delete_menu:
-                    deleteDownloadsDialog();
-                    break;
-                case R.id.share_menu:
-                    shareDownloads();
-                    mode.finish();
-                    break;
-                case R.id.select_all_menu:
-                    selectAllDownloads();
-                    break;
-                case R.id.share_url_menu:
-                    shareUrl();
-                    mode.finish();
-                    break;
+            int itemId = item.getItemId();
+            if (itemId == R.id.delete_menu) {
+                deleteDownloadsDialog();
+            } else if (itemId == R.id.share_menu) {
+                shareDownloads();
+                mode.finish();
+            } else if (itemId == R.id.select_all_menu) {
+                selectAllDownloads();
+            } else if (itemId == R.id.share_url_menu) {
+                shareUrl();
+                mode.finish();
             }
 
             return true;

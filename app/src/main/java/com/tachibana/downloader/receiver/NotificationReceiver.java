@@ -28,7 +28,7 @@ import android.net.Uri;
 import com.tachibana.downloader.R;
 import com.tachibana.downloader.core.utils.Utils;
 import com.tachibana.downloader.service.DownloadService;
-import com.tachibana.downloader.ui.main.MainActivity;
+import com.tachibana.downloader.ui.compose.ComposeMainActivity;
 
 /*
  * The receiver for actions of foreground notification, added by service.
@@ -55,7 +55,7 @@ public class NotificationReceiver extends BroadcastReceiver
         switch (action) {
             /* Send action to the already running service */
             case NOTIFY_ACTION_SHUTDOWN_APP:
-                mainIntent = new Intent(context.getApplicationContext(), MainActivity.class);
+                mainIntent = new Intent(context.getApplicationContext(), ComposeMainActivity.class);
                 mainIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
                 mainIntent.setAction(NOTIFY_ACTION_SHUTDOWN_APP);
                 context.startActivity(mainIntent);

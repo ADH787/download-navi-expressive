@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **This is an unofficial, AI-assisted fork of Download Navi.**
+> It is not affiliated with or endorsed by Tachibana General Laboratories or the
+> original author. The Material You / Material 3 Expressive redesign, Compose UI,
+> settings screens, icon/splash integration and related build changes were produced
+> with AI assistance (**OpenCode coding agent, DeepSeek V4.1 Flash**) under the
+> direction of the fork maintainer, [@ADH787](https://github.com/ADH787).
+> The original download engine and GPL-3.0 code remain under their original
+> copyright. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md), [REDESIGN.md](REDESIGN.md)
+> and [LICENSE.md](LICENSE.md). The F-Droid/GitHub/direct-download links below point
+> to the **upstream** project, not this fork.
+
 [![Releases](https://img.shields.io/github/downloads/TachibanaGeneralLaboratories/download-navi/total.svg)](https://github.com/TachibanaGeneralLaboratories/download-navi/releases)
 [![Crowdin](https://d322cqt584bo4o.cloudfront.net/download-navi/localized.svg)](https://crowdin.com/project/download-navi)
 [![Matrix Room](https://img.shields.io/matrix/download-navi:matrix.org?label=Matrix%20Room)](https://matrix.to/#download-navi:matrix.org)
@@ -15,6 +27,19 @@ Download Navi
 [<img alt="Direct APK Download" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/Direct%20Download/direct-apk-download.png">](https://proninyaroslav.ru/ftp/download_navi/)
 
 Download Navi is a free and Open Source download manager for Android 4.4+.
+
+## Fork changes (AI-assisted)
+
+This fork replaces the foreground Android UI with a Kotlin + Jetpack Compose
+Material 3 Expressive interface, including Material You dynamic colour,
+System/Light/Dark/AMOLED themes, a redesigned settings hub with full-width rows,
+a Compose add-download sheet, and new adaptive/splash icons. The original download
+engine, service, database and repositories are retained.
+
+- [REDESIGN.md](REDESIGN.md) — what changed and the settings-parity checklist
+- [AI_DISCLOSURE.md](AI_DISCLOSURE.md) — scope of AI assistance and licensing notes
+- APK: `app/build/outputs/apk/debug/app-debug.apk` after building, or the debug APK
+  in the maintainer's local download folder
 
 ## 📋 Features
 

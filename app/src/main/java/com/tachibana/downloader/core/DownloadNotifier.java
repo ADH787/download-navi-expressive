@@ -50,7 +50,7 @@ import com.tachibana.downloader.core.system.SystemFacadeHelper;
 import com.tachibana.downloader.core.utils.DateUtils;
 import com.tachibana.downloader.core.utils.Utils;
 import com.tachibana.downloader.receiver.NotificationReceiver;
-import com.tachibana.downloader.ui.main.MainActivity;
+import com.tachibana.downloader.ui.compose.ComposeMainActivity;
 
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -442,7 +442,7 @@ public class DownloadNotifier
                     .build());
 
             /* For starting main activity */
-            Intent startupIntent = new Intent(appContext, MainActivity.class);
+            Intent startupIntent = new Intent(appContext, ComposeMainActivity.class);
             startupIntent.setAction(Intent.ACTION_MAIN);
             startupIntent.addCategory(Intent.CATEGORY_LAUNCHER);
             startupIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);

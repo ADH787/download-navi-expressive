@@ -136,23 +136,17 @@ public class FinishedDownloadsFragment extends DownloadsFragment
     @Override
     public void onItemMenuClicked(int menuId, @NonNull DownloadItem item)
     {
-        switch (menuId) {
-            case R.id.delete_menu:
-                downloadForDeletion = item.info;
-                showDeleteDownloadDialog();
-                break;
-            case R.id.open_details_menu:
-                showDetailsDialog(item.info.id);
-                break;
-            case R.id.share_menu:
-                shareDownload(item);
-                break;
-            case R.id.share_url_menu:
-                shareUrl(item);
-                break;
-            case R.id.redownload_menu:
-                showAddDownloadDialog(item.info);
-                break;
+        if (menuId == R.id.delete_menu) {
+            downloadForDeletion = item.info;
+            showDeleteDownloadDialog();
+        } else if (menuId == R.id.open_details_menu) {
+            showDetailsDialog(item.info.id);
+        } else if (menuId == R.id.share_menu) {
+            shareDownload(item);
+        } else if (menuId == R.id.share_url_menu) {
+            shareUrl(item);
+        } else if (menuId == R.id.redownload_menu) {
+            showAddDownloadDialog(item.info);
         }
     }
 

@@ -1,18 +1,25 @@
-apply plugin: 'com.android.application'
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
 
 android {
     namespace 'com.tachibana.downloader'
-    compileSdkVersion 33
+    compileSdk 37
+
     defaultConfig {
         applicationId 'com.tachibana.downloader'
-        minSdkVersion 19
+        /* Compose Material3 1.5 (expressive) requires API 24+. */
+        minSdkVersion 24
+        /* Kept at 33 on purpose: the download service relies on the pre-34
+         * foreground-service rules. compileSdk is modern for Compose. */
         targetSdkVersion 33
-        versionCode 15
+        versionCode 20
         /*
          * Convection:
          *  major.minor.[revision][-some_info]
          */
-        versionName '1.6.2'
+        versionName '1.6.7-expressive'
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
         vectorDrawables.useSupportLibrary = true
         multiDexEnabled true
@@ -27,17 +34,19 @@ android {
     buildTypes {
         release {
             minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_11
-        targetCompatibility JavaVersion.VERSION_11
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 
     buildFeatures {
         dataBinding true
+        compose true
+        buildConfig true
     }
 
     testOptions.unitTests.includeAndroidResources = true
@@ -60,7 +69,9 @@ tasks.withType(Test) {
 }
 
 def ACRA_VERSION = '5.9.7'
-def ROOM_VERSION = '2.5.1'
+def ROOM_VERSION = '2.7.2'
+def COMPOSE_BOM = '2026.09.00'
+def MATERIAL3_VERSION = '1.5.0'
 
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
@@ -92,6 +103,17 @@ dependencies {
     implementation "androidx.preference:preference:1.2.0"
     // Fix for WorkManager https://github.com/google/ExoPlayer/issues/7993
     implementation 'com.google.guava:guava:31.1-jre'
+
+    /* Kotlin + Jetpack Compose (Material 3 Expressive) */
+    implementation 'androidx.core:core-ktx:1.19.1'
+    implementation 'androidx.activity:activity-compose:1.13.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime-compose:2.11.0'
+    implementation platform("androidx.compose:compose-bom:$COMPOSE_BOM")
+    implementation 'androidx.compose.ui:ui'
+    implementation 'androidx.compose.ui:ui-tooling-preview'
+    implementation "androidx.compose.material3:material3:$MATERIAL3_VERSION"
+    implementation 'androidx.compose.material:material-icons-extended:1.7.8'
+    debugImplementation 'androidx.compose.ui:ui-tooling'
 
     /* ReactiveX */
     implementation 'io.reactivex.rxjava2:rxjava:2.2.21'

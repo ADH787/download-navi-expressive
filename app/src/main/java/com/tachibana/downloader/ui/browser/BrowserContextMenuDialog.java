@@ -100,7 +100,7 @@ public class BrowserContextMenuDialog extends BottomSheetDialogFragment
             {
                 view.getViewTreeObserver().removeOnGlobalLayoutListener(this);
                 BottomSheetDialog dialog = (BottomSheetDialog)getDialog();
-                FrameLayout bottomSheet = dialog.findViewById(R.id.design_bottom_sheet);
+                FrameLayout bottomSheet = dialog.findViewById(com.google.android.material.R.id.design_bottom_sheet);
                 BottomSheetBehavior behavior = BottomSheetBehavior.from(bottomSheet);
                 behavior.setState(BottomSheetBehavior.STATE_EXPANDED);
                 behavior.setPeekHeight(0);
@@ -120,16 +120,13 @@ public class BrowserContextMenuDialog extends BottomSheetDialogFragment
         Intent i = new Intent();
         i.putExtra(TAG_URL, getArguments().getString(TAG_URL));
 
-        switch (v.getId()) {
-            case R.id.share:
-                i.setAction(TAG_ACTION_SHARE);
-                break;
-            case R.id.download_from_link:
-                i.setAction(TAG_ACTION_DOWNLOAD);
-                break;
-            case R.id.copy_link:
-                i.setAction(TAG_ACTION_COPY);
-                break;
+        int viewId = v.getId();
+        if (viewId == R.id.share) {
+            i.setAction(TAG_ACTION_SHARE);
+        } else if (viewId == R.id.download_from_link) {
+            i.setAction(TAG_ACTION_DOWNLOAD);
+        } else if (viewId == R.id.copy_link) {
+            i.setAction(TAG_ACTION_COPY);
         }
 
         finish(i, FragmentCallback.ResultCode.OK);

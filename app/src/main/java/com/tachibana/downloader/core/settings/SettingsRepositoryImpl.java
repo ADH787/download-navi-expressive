@@ -48,7 +48,7 @@ public class SettingsRepositoryImpl implements SettingsRepository
         /* Appearance settings */
         static int theme(@NonNull Context context)
         {
-            return Integer.parseInt(context.getString(R.string.pref_theme_light_value));
+            return Integer.parseInt(context.getString(R.string.pref_theme_system_value));
         }
         static final boolean progressNotify = true;
         static final boolean finishNotify = true;
@@ -195,7 +195,7 @@ public class SettingsRepositoryImpl implements SettingsRepository
     public void pendingNotify(boolean val)
     {
         pref.edit()
-                .putBoolean(appContext.getString(R.string.pref_key_finish_notify), val)
+                .putBoolean(appContext.getString(R.string.pref_key_pending_notify), val)
                 .apply();
     }
 

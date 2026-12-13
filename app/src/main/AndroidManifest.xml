@@ -39,24 +39,24 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         tools:targetApi="33">
 
-        <activity android:name=".ui.main.MainActivity"
+        <activity android:name=".ui.compose.ComposeMainActivity"
             android:theme="@style/AppTheme.Launcher"
+            android:windowSoftInputMode="adjustResize"
             android:exported="true">
             <meta-data
                 android:name="android.app.shortcuts"
                 android:resource="@xml/shortcuts" />
-            <meta-data android:name="android.app.searchable"
-                android:resource="@xml/searchable"/>
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
                 <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
             </intent-filter>
-            <intent-filter>
-                <action android:name="android.intent.action.SEARCH" />
-            </intent-filter>
         </activity>
+
+        <activity android:name=".ui.main.MainActivity"
+            android:theme="@style/AppTheme.Launcher"
+            android:exported="false" />
 
         <activity android:name=".ui.adddownload.AddDownloadActivity"
             android:exported="true"
