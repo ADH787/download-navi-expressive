@@ -582,8 +582,8 @@ fun AboutSettings(state: SettingsState, onMessage: (String) -> Unit) {
             SettingRow(
                 icon = Icons.Rounded.Code,
                 title = stringResource(R.string.source_code),
-                subtitle = "github.com/ADH787/download-navi-expressive",
-                onClick = { openUrl(context, "https://github.com/ADH787/download-navi-expressive", onMessage) },
+                subtitle = "github.com/ADH787/download-navi",
+                onClick = { openUrl(context, "https://github.com/ADH787/download-navi", onMessage) },
             )
             RowDivider()
             SettingRow(

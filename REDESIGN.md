@@ -1,4 +1,4 @@
-> **Unofficial, AI-assisted standalone build.** The Compose redesign and related changes were
+> **Unofficial, AI-assisted fork.** The Compose redesign and related changes were
 > produced with AI assistance; see [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 
 # Download Navi — Material 3 Expressive redesign

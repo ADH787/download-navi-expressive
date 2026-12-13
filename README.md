@@ -1,28 +1,28 @@
 > [!IMPORTANT]
-> **This is an unofficial, AI-assisted standalone build of Download Navi.**
+> **This is an unofficial, AI-assisted fork of Download Navi.**
 > It is not affiliated with, endorsed by, or maintained by Tachibana General
-> Laboratories or the original author. This is an independent standalone repository,
-> not a GitHub fork; it is based on the upstream source. The Material You / Material 3 Expressive
+> Laboratories or the original author. This is a GitHub fork based on the upstream
+> source. The Material You / Material 3 Expressive
 > redesign, Compose UI, settings screens, icon/splash integration and related build
 > changes were produced with AI assistance (**OpenCode coding agent, DeepSeek V4.1
-> Flash**) under the direction of the repository maintainer, [@ADH787](https://github.com/ADH787).
+> Flash**) under the direction of the fork maintainer, [@ADH787](https://github.com/ADH787).
 > The original download engine and GPL-3.0 code remain under their original copyright.
 > See [AI_DISCLOSURE.md](AI_DISCLOSURE.md), [REDESIGN.md](REDESIGN.md) and
 > [LICENSE.md](LICENSE.md).
 
-# Download Navi — AI-assisted Material You build
+# Download Navi — AI-assisted Material You fork
 
 ![Download Navi](fastlane/metadata/android/en-US/images/featureGraphic.png)
 
-An unofficial standalone build of the Download Navi Android download manager, with the
+An unofficial fork of the Download Navi Android download manager, with the
 foreground UI rebuilt in Kotlin + Jetpack Compose using Material 3 Expressive.
 The original download engine, service, Room database and repositories are retained.
 
 ## Download
 
-[![Latest release](https://img.shields.io/github/v/release/ADH787/download-navi-expressive?include_prereleases&label=release)](https://github.com/ADH787/download-navi-expressive/releases)
+[![Latest release](https://img.shields.io/github/v/release/ADH787/download-navi?include_prereleases&label=release)](https://github.com/ADH787/download-navi/releases)
 
-- **Debug APK:** [DownloadNavi-expressive-debug.apk](https://github.com/ADH787/download-navi-expressive/releases/download/v1.6.7-expressive/DownloadNavi-expressive-debug.apk)
+- **Debug APK:** [DownloadNavi-expressive-debug.apk](https://github.com/ADH787/download-navi/releases/download/v1.6.7-expressive/DownloadNavi-expressive-debug.apk)
 - **Source code:** this repository; every GitHub release also includes automatic
   source archives plus an explicit source ZIP asset.
 
@@ -37,7 +37,7 @@ signature, uninstall it first (doing so will remove app data). The package id re
   <img src="docs/screenshots/settings.png" width="320" alt="Settings screen" />
 </p>
 
-## Changes in this build (AI-assisted)
+## Fork changes (AI-assisted)
 
 - Kotlin + Jetpack Compose **Material You / Material 3 Expressive** foreground UI
 - **System** (default), **Light**, **Dark** and optional **AMOLED** themes
@@ -81,12 +81,11 @@ as fallbacks.
 
 ## Upstream, attribution and license
 
-This is an unofficial standalone build based on **Download Navi**, originally by Tachibana General
+This is an unofficial fork of **Download Navi**, originally by Tachibana General
 Laboratories, LLC and Yaroslav Pronin. Upstream copyright notices are retained in the
-source files. This independent repository is **not** a GitHub fork and is **not** affiliated
-with or endorsed by the upstream project.
+source files. This fork is **not** affiliated with or endorsed by the upstream project.
 
-This repository remains licensed under the **GNU GPL v3.0**; see [LICENSE.md](LICENSE.md).
+This fork remains licensed under the **GNU GPL v3.0**; see [LICENSE.md](LICENSE.md).
 Bundled fonts and their licenses are documented in [AI_DISCLOSURE.md](AI_DISCLOSURE.md)
 and `app/src/main/assets/`.
 

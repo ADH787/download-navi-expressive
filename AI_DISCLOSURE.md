@@ -1,13 +1,13 @@
-# AI Assistance & Standalone Repository Disclosure
+# AI Assistance & Fork Disclosure
 
-This repository is an **unofficial standalone build** based on **Download Navi**, originally by
+This repository is an **unofficial fork** of **Download Navi**, originally by
 Tachibana General Laboratories, LLC and Yaroslav Pronin.
 This repository is **not affiliated with, sponsored by, or endorsed by** the upstream
-project or its authors. It is an independent standalone repository, not a GitHub fork.
+project or its authors.
 
 ## AI-assisted changes
 
-The following changes in this repository were produced with AI assistance, using the
+The following changes in this fork were produced with AI assistance, using the
 **OpenCode coding agent with the DeepSeek V4.1 Flash model**, under the direction of
 the repository maintainer ([@ADH787](https://github.com/ADH787)):
 
@@ -29,13 +29,13 @@ approved or tested these changes.
 
 ## Licensing and attribution
 
-- This repository remains licensed under the **GNU GPL v3.0**; see [LICENSE.md](LICENSE.md).
+- This fork remains licensed under the **GNU GPL v3.0**; see [LICENSE.md](LICENSE.md).
 - Original copyright notices are retained. © Tachibana General Laboratories, LLC and
   Yaroslav Pronin.
 - The bundled **Google Sans Flex** font is © Google LLC, licensed under the SIL Open
   Font License 1.1 (`app/src/main/assets/OFL-GoogleSansFlex.txt`).
-- The app icon artwork was supplied by the repository maintainer. It is included at the
-  maintainer's direction and is not claimed as original work by this repository; verify
+- The app icon artwork was supplied by the fork maintainer. It is included at the
+  maintainer's direction and is not claimed as original work by this fork; verify
   redistribution rights before using it commercially.
-- This repository is provided **without warranty**, as described by the GPL. AI-assisted
+- This fork is provided **without warranty**, as described by the GPL. AI-assisted
   changes may contain mistakes; test before relying on them.

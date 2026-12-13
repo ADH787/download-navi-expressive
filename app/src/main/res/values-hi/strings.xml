@@ -299,10 +299,10 @@
     <string name="pref_browser_search_engine_title">खोज इंजन</string>
     <!-- About dialog -->
     <string name="about_title">Download Navi बारे में</string>
-    <string name="about_description"><![CDATA[    अधिक जानकारी और भी परियोजना में मदद करने के लिए: <a href="https://github.com/ADH787/download-navi-expressive">https://github.com/ADH787/download-navi-expressive</a><br><br>
+    <string name="about_description"><![CDATA[    अधिक जानकारी और भी परियोजना में मदद करने के लिए: <a href="https://github.com/ADH787/download-navi">https://github.com/ADH787/download-navi</a><br><br>
     Download Navi एंड्रॉयड 4.4 + के लिए एक स्वतंत्र और खुला स्रोत डाउनलोड प्रबंधक है<br><br>
     Download Navi मुफ्त सॉफ्टवेयर है, की शर्तों के तहत जारी <a href="http://www.gnu.org/copyleft/gpl.html">GNU General Public License v3 (GPLv3)</a><br><br>
-    <a href="https://github.com/ADH787/download-navi-expressive/blob/HEAD/PRIVACY.md">गोपनीयता नीति</a>]]></string>
+    <a href="https://github.com/ADH787/download-navi/blob/HEAD/PRIVACY.md">गोपनीयता नीति</a>]]></string>
     <string name="about_changelog">परिवर्तन लॉग</string>
     <string name="file_not_available">File Nahi available hai</string>
 </resources>
